@@ -1,0 +1,45 @@
+:root {
+  /* Premium Eco Theme */
+  --color-bg-dark: #0a1f1c; /* Deep Jungle Green */
+  --color-bg-card: rgba(20, 40, 35, 0.7);
+  --color-primary: #00ffc3; /* Electric Teal */
+  --color-secondary: #20c997;
+  --color-accent: #ffd700; /* Subtle Gold for urgency */
+  --color-text-main: #e0faff;
+  --color-text-muted: #8da399;
+  
+  /* Glassmorphism */
+  --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  --backdrop-blur: blur(12px);
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+
+  /* Typography */
+  --font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-main);
+  font-family: var(--font-family);
+  min-height: 100vh;
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(0, 255, 195, 0.1) 0%, transparent 20%),
+    radial-gradient(circle at 90% 80%, rgba(32, 201, 151, 0.1) 0%, transparent 20%);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: var(--color-text-main);
+}
